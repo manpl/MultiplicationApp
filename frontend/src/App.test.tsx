@@ -19,6 +19,8 @@ describe('practice setup and answer screen', () => {
     await waitFor(() => expect(group.querySelectorAll('button')).toHaveLength(4));
     const choices = group.querySelectorAll('button');
     expect(new Set([...choices].map((button) => button.textContent)).size).toBe(4);
+    expect(screen.getByRole('gridcell', { name: 'Row 1, column 1' })).toBeInTheDocument();
+    expect(screen.getByRole('gridcell', { name: 'Row 10, column 10' })).toBeInTheDocument();
   });
 
   it('pauses the question and resumes from the pause screen', async () => {

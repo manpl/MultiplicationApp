@@ -1,7 +1,7 @@
 # MultiplicationApp Requirements
 
 Status: Draft  
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## 1. Purpose
 
@@ -9,18 +9,13 @@ MultiplicationApp is a web application that helps children practise multiplicati
 
 ## 2. Technology and scope
 
-- The frontend shall use React JS.
-- The backend shall use Node.js.
-- The application shall use SQLite for persistent storage.
-- A player shall identify themselves using a name. User accounts are not required.
-- Data export is outside the current scope.
 
 ## 3. Game configuration
 
 - The player shall enter a name before playing.
 - The maximum multiplication number shall be configurable up to 20.
 - The multiplication range starts at 1, but questions shall never involve multiplication by 1. Both factors in a question shall therefore be at least 2 and no greater than the configured maximum.
-- The player shall be able to optionally select a subset of multiplication tables.
+- The player shall be able to optionally select a subset of numbers to practise as multiplication factors. The selection control shall be labelled “Practise multiplication with selected numbers” rather than referring to “tables”.
 - The player shall configure a game to contain between 5 and 100 attempts, inclusive. The total includes retries.
 - Each question shall have a timer. The timer configuration and duration remain to be defined.
 - The player shall be able to choose either a four-choice answer mode or a text-input answer mode. The multiple-choice mode shall present exactly four options.
