@@ -11,6 +11,10 @@ npm run dev
 
 Run checks with `npm test` and `npm run build`.
 
+## GitHub Pages
+
+The workflow in [`.github/workflows/pages.yml`](.github/workflows/pages.yml) publishes the app when changes reach the `frontend_only` branch, or when run manually. It tests and builds with the `/MultiplicationApp/` asset base, then deploys the `dist` directory. In the GitHub repository, select **Settings → Pages → Build and deployment → Source: GitHub Actions**. The project site will be at `https://manpl.github.io/MultiplicationApp/` after a successful deployment.
+
 ## Game decisions
 
 - The question timer defaults to 15 seconds and can be set from 5 to 120 seconds.
